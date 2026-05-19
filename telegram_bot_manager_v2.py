@@ -26,10 +26,10 @@ from telethon.tl.functions.channels import JoinChannelRequest
 # ═════════════════════════════════════════════════════════════════
 
 BOT_TOKEN = "8821493954:AAFq_3lBHYUahOanJgIVcV3HielzuPPLRTk"
-BOT_USERNAME = "TelegramAutoSenderBot"  # Your bot username
+BOT_USERNAME = "myhoostro_bot"  # Your bot username
 
-API_ID = "YOUR_API_ID"
-API_HASH = "YOUR_API_HASH"
+API_ID = "21952127"
+API_HASH = "e0a3741bb3b132947d86d8fc6218eebe"
 
 DATA_DIR = "bot_data"
 LOG_DIR = "bot_logs"
