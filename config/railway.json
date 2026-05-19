@@ -1,0 +1,15 @@
+{
+  "build": {
+    "builder": "dockerfile"
+  },
+  "services": [
+    {
+      "name": "dashboard",
+      "startCommand": "python web_dashboard.py"
+    },
+    {
+      "name": "bot",
+      "startCommand": "python telegram_bot_manager_v2.py"
+    }
+  ]
+}

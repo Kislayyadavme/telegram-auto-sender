@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: telegram-dashboard
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python web_dashboard.py
+    envVars:
+      - key: BOT_TOKEN
+        scope: build_and_runtime
+      - key: API_ID
+        scope: build_and_runtime
+      - key: API_HASH
+        scope: build_and_runtime
+      - key: FLASK_PORT
+        value: "5000"
+        scope: build_and_runtime
+
+  - type: background_worker
+    name: telegram-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python telegram_bot_manager_v2.py
+    envVars:
+      - key: BOT_TOKEN
+        scope: build_and_runtime
+      - key: API_ID
+        scope: build_and_runtime
+      - key: API_HASH
+        scope: build_and_runtime
